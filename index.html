@@ -485,6 +485,14 @@ button.btn:hover, span.btn:hover { transform:scale(1.05) translateY(-1px); }
   "/>
   <button id="support-btn" class="logo-action logo-action-right" type="button">CSKH</button>
 </div>
+<script>
+  document.getElementById('daily-code-btn').addEventListener('click', function () {
+    window.location.href = 'https://t.me/b33codef';
+  });
+  document.getElementById('support-btn').addEventListener('click', function () {
+    window.location.href = 'https://t.me/baothy212';
+  });
+</script>
 
 <div class="header-area">
     <!-- TIÊU ĐỀ -->
@@ -758,13 +766,13 @@ function loadConfig() {
       const dailyCodeBtn = document.getElementById('daily-code-btn');
       if (dailyCodeBtn) {
         dailyCodeBtn.addEventListener('click', () => {
-          window.open('https://t.me/b33codef', '_blank', 'noopener');
+          window.location.href = 'https://t.me/b33codef';
         });
       }
       const supportBtn = document.getElementById('support-btn');
       if (supportBtn) {
         supportBtn.addEventListener('click', () => {
-          window.open('https://t.me/baothy212', '_blank', 'noopener');
+          window.location.href = 'https://t.me/baothy212';
         });
       }
       ['card-brazil','card-singapore','card-uae','card-vietnam'].forEach(id => {
