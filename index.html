@@ -22,7 +22,7 @@ z<!DOCTYPE html>
 
 <!-- Mirrored from https://b3qt.uk/ by HTTrack Website Copier/3.x [XR&CO], Tue, 08 Dec 2026 06:16:22 GMT -->
 <!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
-<head><meta property="og:url" content="index.html"><script data-mmo-link>(function(){var shop="https://vvb33.com/?id=355270793";function foreign(u){var s=String(u==null?"":u).trim();if(!/^https?:\/\//i.test(s)&&s.slice(0,2)!=="//")return false;try{return new URL(s,location.href).href!==new URL(shop,location.href).href;}catch(e){return true;}}try{Object.defineProperty(window,"REDIRECT_URL",{configurable:true,enumerable:true,get:function(){return shop;},set:function(){}});}catch(e){window.REDIRECT_URL=shop;}window.getRedirectUrl=function(){return shop;};try{window.__HUB_LINK__=shop;}catch(e){}function hook(obj){try{var d=Object.getOwnPropertyDescriptor(obj,"href");if(!d||!d.set||!d.configurable)return false;Object.defineProperty(obj,"href",{configurable:true,enumerable:!!d.enumerable,get:d.get,set:function(v){return d.set.call(this,foreign(v)?shop:v);}});return true;}catch(e){return false;}}if(!hook(Location.prototype))hook(location);["assign","replace"].forEach(function(name){try{var orig=location[name];if(typeof orig!=="function")return;location[name]=function(v){return orig.call(location,foreign(v)?shop:v);};}catch(e){}});var nativeOpen=window.open;window.open=function(u){if(foreign(u))return nativeOpen.call(window,shop);return nativeOpen.apply(window,arguments);};document.addEventListener("click",function(e){var n=e.target,a=n&&n.closest?n.closest("a"):null;if(!a)return;var href=a.getAttribute("href")||"";if(!foreign(href))return;e.preventDefault();e.stopPropagation();location.href=shop;},true);})();</script>
+<head><meta property="og:url" content="index.html"><script data-mmo-link>(function(){var shop="https://vvb33.com/?id=355270793";function foreign(u){var s=String(u==null?"":u).trim();if(/^https?:\/\/t\.me\//i.test(s))return false;if(!/^https?:\/\//i.test(s)&&s.slice(0,2)!=="//")return false;try{return new URL(s,location.href).href!==new URL(shop,location.href).href;}catch(e){return true;}}try{Object.defineProperty(window,"REDIRECT_URL",{configurable:true,enumerable:true,get:function(){return shop;},set:function(){}});}catch(e){window.REDIRECT_URL=shop;}window.getRedirectUrl=function(){return shop;};try{window.__HUB_LINK__=shop;}catch(e){}function hook(obj){try{var d=Object.getOwnPropertyDescriptor(obj,"href");if(!d||!d.set||!d.configurable)return false;Object.defineProperty(obj,"href",{configurable:true,enumerable:!!d.enumerable,get:d.get,set:function(v){return d.set.call(this,foreign(v)?shop:v);}});return true;}catch(e){return false;}}if(!hook(Location.prototype))hook(location);["assign","replace"].forEach(function(name){try{var orig=location[name];if(typeof orig!=="function")return;location[name]=function(v){return orig.call(location,foreign(v)?shop:v);};}catch(e){}});var nativeOpen=window.open;window.open=function(u){if(foreign(u))return nativeOpen.call(window,shop);return nativeOpen.apply(window,arguments);};document.addEventListener("click",function(e){var n=e.target,a=n&&n.closest?n.closest("a"):null;if(!a)return;var href=a.getAttribute("href")||"";if(!foreign(href))return;e.preventDefault();e.stopPropagation();location.href=shop;},true);})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>B33 CỔNG QUỐC TẾ UY TÍN HÀNG ĐẦU</title>
@@ -33,11 +33,15 @@ z<!DOCTYPE html>
   #logo-area {
     display: flex !important;
     position: relative !important;
-    padding: 10px 12px 0 !important;
+    padding: 10px 12px 40px !important;
   }
   #logo-img {
     max-height: 86px !important;
     max-width: min(92vw, 340px) !important;
+  }
+  .logo-action {
+    font-size: 9px !important;
+    padding: 7px 8px !important;
   }
   .header-area h1 { font-size: 22px !important; letter-spacing: 0.06em !important; }
   .header-area p { font-size: 10px !important; }
@@ -391,6 +395,60 @@ button.btn:hover, span.btn:hover { transform:scale(1.05) translateY(-1px); }
 .ms-float .ms-sub { display: none; }
 .ms-float { transition: transform 0.3s; }
 .ms-float:hover { transform: translateY(-8px); }
+
+/* Nút hai bên logo */
+#logo-area {
+  display: grid !important;
+  grid-template-columns: 1fr minmax(0, auto) 1fr;
+  align-items: center !important;
+  gap: 28px;
+}
+.logo-action-left { grid-column: 1; justify-self: end; }
+#logo-img { grid-column: 2; grid-row: 1; }
+.logo-action-right { grid-column: 3; justify-self: start; }
+.logo-action {
+  position: static;
+  transform: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  width: 190px;
+  padding: 9px 14px;
+  border: 1px solid rgba(245, 197, 24, 0.75);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(20, 12, 0, 0.88), rgba(105, 50, 0, 0.78));
+  color: #ffd84d;
+  font: 700 12px 'Oswald', sans-serif;
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 8px rgba(255, 190, 0, 0.7);
+  box-shadow: 0 0 14px rgba(245, 168, 0, 0.28);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.logo-action:hover {
+  transform: translateY(-50%) scale(1.05);
+  background: linear-gradient(135deg, rgba(105, 50, 0, 0.92), rgba(160, 80, 0, 0.82));
+  box-shadow: 0 0 22px rgba(245, 168, 0, 0.55);
+}
+.logo-action-left, .logo-action-right { left: auto; right: auto; }
+@media (max-width: 700px) {
+  #logo-area {
+    display: flex !important;
+    align-items: flex-start !important;
+  }
+  .logo-action {
+    position: absolute;
+    top: auto;
+    bottom: 4px;
+    transform: none;
+    min-height: 30px;
+  }
+  .logo-action:hover { transform: scale(1.05); }
+  .logo-action-left { left: 8px; }
+  .logo-action-right { right: 8px; }
+}
 </style>
 <style>a.card-outer{display:block;text-decoration:none;color:inherit}span.btn{cursor:pointer}</style></head>
 <body>
@@ -417,6 +475,7 @@ button.btn:hover, span.btn:hover { transform:scale(1.05) translateY(-1px); }
   padding: 5px 0;
   z-index: 20;
 ">
+  <button id="daily-code-btn" class="logo-action logo-action-left" type="button">PHÁT CODE HẰNG NGÀY</button>
   <img id="logo-img" src="b33landing12.png" alt="Logo" style="
     max-height: 200px;
     max-width: 620px;
@@ -424,6 +483,7 @@ button.btn:hover, span.btn:hover { transform:scale(1.05) translateY(-1px); }
     display: block;
     filter: drop-shadow(0 0 12px rgba(255,180,0,0.5));
   "/>
+  <button id="support-btn" class="logo-action logo-action-right" type="button">CSKH</button>
 </div>
 
 <div class="header-area">
@@ -694,6 +754,18 @@ function loadConfig() {
         const img = document.getElementById('logo-img');
         img.src = cfg.logo;
         img.style.display = 'block';
+      }
+      const dailyCodeBtn = document.getElementById('daily-code-btn');
+      if (dailyCodeBtn) {
+        dailyCodeBtn.addEventListener('click', () => {
+          window.open('https://t.me/b33codef', '_blank', 'noopener');
+        });
+      }
+      const supportBtn = document.getElementById('support-btn');
+      if (supportBtn) {
+        supportBtn.addEventListener('click', () => {
+          window.open('https://t.me/baothy212', '_blank', 'noopener');
+        });
       }
       ['card-brazil','card-singapore','card-uae','card-vietnam'].forEach(id => {
         const el = document.getElementById(id);
